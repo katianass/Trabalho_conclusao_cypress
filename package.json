@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "test": "cypress run",
+    "test:report": "cypress run --reporter cypress-mochawesome-reporter"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "cypress": "^13.17.0",
+    "cypress-mochawesome-reporter": "^4.0.2"
+  }
+}
